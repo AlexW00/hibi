@@ -22,7 +22,7 @@ The two apps are separate. Purchases in one don't unlock the other.
 
 ### iCloud sync
 
-Your binders sync through your own iCloud account when iCloud is turned on for Hibi Scrapbook in your device's settings. Use the same Apple Account on each device. A binder syncs as a whole. If you edit the same binder on two devices, let one finish syncing before you continue on the other.
+Your binders sync through your own iCloud account. Turn it on or off in Hibi Scrapbook's Settings under iCloud Sync, and use the same Apple Account on each device. A binder syncs as a whole. If you edit the same binder on two devices, let one finish syncing before you continue on the other.
 
 ### Voice memos
 
