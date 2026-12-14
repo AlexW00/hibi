@@ -1,0 +1,23 @@
+title: "[Idea] "
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app is this for?
+      options:
+        - Hibi Calendar
+        - Hibi Scrapbook
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like to do, and why would it help?
+    validations:
+      required: true
+  - type: textarea
+    id: sketches
+    attributes:
+      label: Sketches or examples
+      description: Optional.

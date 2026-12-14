@@ -1,0 +1,37 @@
+title: "[Question] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking. Common answers are in [SUPPORT.md](https://github.com/AlexW00/hibi/blob/main/SUPPORT.md).
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app is this about?
+      options:
+        - Hibi Calendar
+        - Hibi Scrapbook
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What happened, or what would you like to know?
+      description: For a problem, include the steps that lead to it and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS or iPadOS version
+      placeholder: iPhone 17, iOS 27.2
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in the app's Settings, or in the App Store.
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Optional. Leave out anything personal.

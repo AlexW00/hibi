@@ -1,0 +1,17 @@
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app did you make this in?
+      options:
+        - Hibi Calendar
+        - Hibi Scrapbook
+    validations:
+      required: true
+  - type: textarea
+    id: show
+    attributes:
+      label: Show us
+      description: Add pictures of your pages and tell us about them.
+    validations:
+      required: true
